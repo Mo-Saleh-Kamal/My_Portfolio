@@ -21,6 +21,17 @@
     />
 
     <style>
+      ::-webkit-scrollbar{
+        width: 10px;
+      }
+      ::-webkit-scrollbar-track{
+        background: #535252;
+        
+      }
+      ::-webkit-scrollbar-thumb{
+        background: var(--main_color);
+        border-radius: 5px;
+      }
       /* =====================================================
          RESET
       ===================================================== */
@@ -2271,7 +2282,7 @@
 
         <div class="about-img reveal-right">
           <img
-            src="img/photo_2026-09-13_01-15-53.jpg"
+            src="img/2.png"
             alt="About Mohamed Saleh"
           />
         </div>
@@ -2478,7 +2489,7 @@
             </a>
 
             <a
-              href="https://wa.me/+201554879603"
+              href="https://wa.me/+201550767324"
               target="_blank"
               rel="noopener"
             >
@@ -2488,15 +2499,22 @@
           </div>
         </div>
 
-
-
         <form class="reveal-right" id="contactForm">
           <div class="inpts-form">
             <input type="text" id="fullName" placeholder="Full Name" required />
 
             <input type="email" id="email" placeholder="Email" required />
 
-            <input type="text" id="phone" placeholder="Phone Number" required />
+            <input
+              type="tel"
+              id="phone"
+              placeholder="Phone Number"
+              maxlength="11"
+              minlength="11"
+              pattern="0[0-9]{10}"
+              inputmode="numeric"
+              required
+            />
 
             <input type="text" id="subject" placeholder="Subject" required />
 
@@ -2789,7 +2807,22 @@
         const subject = document.getElementById("subject").value;
         const message = document.getElementById("message").value;
 
-        const myWhatsApp = "201550767324";
+        const myWhatsApp = "201554879603";
+
+
+
+        
+
+
+
+
+
+
+
+
+
+
+
 
         const whatsappMessage = `
 Hello Mohamed 👋
